@@ -1,0 +1,345 @@
+/* app/globals.css - FIXED VERSION */
+@import 'leaflet/dist/leaflet.css';
+
+/* ==================== */
+/* TAILWINDCSS          */
+/* ==================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==================== */
+/* LEAFLET CSS          */
+/* Import from node_modules */
+/* ==================== */
+
+/* ==================== */
+/* CUSTOM PROPERTIES    */
+/* ==================== */
+/* Leaflet specific fixes */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.leaflet-control-zoom {
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom a {
+  border-radius: 0 !important;
+  border: none !important;
+  width: 36px !important;
+  height: 36px !important;
+  line-height: 36px !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #f3f4f6 !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* RTL Support */
+[dir='rtl'] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir='ltr'] {
+  direction: ltr;
+  text-align: left;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes loginFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-login-fade-in {
+  animation: loginFadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-login-fade-in-delayed {
+  opacity: 0;
+  animation: loginFadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+}
+
+@keyframes cardHover {
+  to {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Layout fix for sidebar - prevent overflow */
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+/* Mobile optimization - prevent horizontal scroll */
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* Prevent text overflow on mobile */
+button, input, select, textarea, a {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Mobile-first card spacing */
+@media (max-width: 768px) {
+  .card-base,
+  .card-interactive {
+    padding: 1rem;
+    margin: 0 auto;
+    width: 100%;
+  }
+  
+  /* Reduce padding on small screens */
+  body {
+    padding: 0;
+    margin: 0;
+  }
+  
+  /* Fix grid overflow */
+  .grid {
+    gap: 0.75rem;
+  }
+  
+  .gap-6 {
+    gap: 1rem !important;
+  }
+  
+  /* Responsive button sizing */
+  button {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  
+  /* Responsive text */
+  h1, h2, h3, h4, h5, h6 {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  
+  p, span, label {
+    word-wrap: break-word;
+  }
+}
+
+.md\:fixed.md\:left-0.md\:top-0 {
+  z-index: 40;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-300 ease-out;
+}
+
+/* Premium card design system */
+.card-base {
+  @apply bg-white rounded-2xl border border-border shadow-sm transition-all duration-300 ease-out;
+}
+
+.card-base:hover {
+  @apply shadow-lg border-primary/30 -translate-y-1;
+}
+
+.card-interactive {
+  @apply bg-white rounded-2xl border border-border shadow-sm transition-all duration-300 ease-out cursor-pointer active:scale-95 hover:shadow-lg hover:border-primary/30 hover:-translate-y-1;
+}
+
+/* Button enhancements */
+.btn-base {
+  @apply transition-all duration-200 active:scale-95;
+}
+
+/* Focus ring */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 50 20% 97%;
+    --foreground: 20 10% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 15%;
+    --primary: 18 90% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 100% 72%;
+    --secondary-foreground: 20 10% 15%;
+    --muted: 50 15% 90%;
+    --muted-foreground: 20 10% 45%;
+    --accent: 12 85% 62%;
+    --accent-foreground: 0 0% 100%;
+    --critical: 0 85% 60%;
+    --critical-foreground: 0 0% 100%;
+    --high: 25 95% 60%;
+    --high-foreground: 0 0% 100%;
+    --normal: 90 60% 60%;
+    --normal-foreground: 0 0% 100%;
+    --success: 120 70% 55%;
+    --success-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 50 20% 92%;
+    --input: 50 20% 95%;
+    --ring: 18 90% 58%;
+    --chart-1: 18 90% 58%;
+    --chart-2: 36 100% 72%;
+    --chart-3: 12 85% 62%;
+    --chart-4: 90 60% 60%;
+    --chart-5: 0 85% 60%;
+    --radius: 1rem;
+    --sidebar-background: 50 20% 97%;
+    --sidebar-foreground: 20 10% 15%;
+    --sidebar-primary: 18 90% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 36 100% 72%;
+    --sidebar-accent-foreground: 20 10% 15%;
+    --sidebar-border: 50 20% 92%;
+    --sidebar-ring: 18 90% 58%;
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

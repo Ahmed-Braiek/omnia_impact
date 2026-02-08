@@ -1,0 +1,383 @@
+{
+  "families": [
+    {
+      "id": "FAM001",
+      "name": "Famille Ben Ali",
+      "referenceNumber": "FAM-2024-001",
+      "contactPerson": "Fatima Ben Ali",
+      "phoneNumber": "+216 71 123 4567",
+      "email": "fatima.benali@example.com",
+      "address": "Rue de la République, Cité El Khadra",
+      "gouvernorat": "Tunis",
+      "ville": "Tunis",
+      "latitude": 36.8065,
+      "longitude": 10.1957,
+      "numberOfMembers": 6,
+      "childrenUnder6": 2,
+      "elderlyMembers": 1,
+      "chronicDiseases": true,
+      "medicalNeeds": "Diabète, hypertension",
+      "status": "active",
+      "aiScore": 85
+    },
+    {
+      "id": "FAM002",
+      "name": "Famille Hammami",
+      "referenceNumber": "FAM-2024-002",
+      "contactPerson": "Ahmed Hammami",
+      "phoneNumber": "+216 75 234 5678",
+      "address": "Avenue Bourguiba, Sfax",
+      "gouvernorat": "Sfax",
+      "ville": "Sfax",
+      "latitude": 34.7405,
+      "longitude": 10.7603,
+      "numberOfMembers": 8,
+      "childrenUnder6": 3,
+      "elderlyMembers": 2,
+      "chronicDiseases": true,
+      "disabilities": true,
+      "medicalNeeds": "Arthrite, insuffisance rénale",
+      "status": "active",
+      "aiScore": 92
+    },
+    {
+      "id": "FAM003",
+      "name": "Famille Chaâbani",
+      "referenceNumber": "FAM-2024-003",
+      "contactPerson": "Samira Chaâbani",
+      "phoneNumber": "+216 72 345 6789",
+      "address": "Sousse Medina, Place Farhat Hached",
+      "gouvernorat": "Sousse",
+      "ville": "Sousse",
+      "latitude": 35.8256,
+      "longitude": 10.6369,
+      "numberOfMembers": 5,
+      "childrenUnder6": 1,
+      "elderlyMembers": 1,
+      "chronicDiseases": false,
+      "medicalNeeds": "Suivi prénatal",
+      "status": "active",
+      "aiScore": 65
+    },
+    {
+      "id": "FAM004",
+      "name": "Famille El Arbi",
+      "referenceNumber": "FAM-2024-004",
+      "contactPerson": "Mohamed El Arbi",
+      "phoneNumber": "+216 76 456 7890",
+      "address": "Rue 14 Janvier, Kairouan",
+      "gouvernorat": "Kairouan",
+      "ville": "Kairouan",
+      "latitude": 35.6711,
+      "longitude": 10.0963,
+      "numberOfMembers": 7,
+      "childrenUnder6": 2,
+      "elderlyMembers": 3,
+      "chronicDiseases": true,
+      "medicalNeeds": "Tension artérielle, diabète",
+      "status": "inactive",
+      "aiScore": 55
+    },
+    {
+      "id": "FAM005",
+      "name": "Famille Oueslati",
+      "referenceNumber": "FAM-2024-005",
+      "contactPerson": "Nadia Oueslati",
+      "phoneNumber": "+216 73 567 8901",
+      "address": "Rue Tahar Sfar, Gafsa",
+      "gouvernorat": "Gafsa",
+      "ville": "Gafsa",
+      "latitude": 34.4253,
+      "longitude": 8.7838,
+      "numberOfMembers": 4,
+      "childrenUnder6": 0,
+      "elderlyMembers": 2,
+      "chronicDiseases": true,
+      "disabilities": true,
+      "medicalNeeds": "Perte mobilité, diabète",
+      "status": "active",
+      "aiScore": 88
+    },
+    {
+      "id": "FAM006",
+      "name": "Famille Brahim",
+      "referenceNumber": "FAM-2024-006",
+      "contactPerson": "Leïla Brahim",
+      "phoneNumber": "+216 78 678 9012",
+      "address": "Tozeur Nouvelle Ville",
+      "gouvernorat": "Tozeur",
+      "ville": "Tozeur",
+      "latitude": 33.9242,
+      "longitude": 8.1373,
+      "numberOfMembers": 6,
+      "childrenUnder6": 2,
+      "elderlyMembers": 1,
+      "chronicDiseases": false,
+      "medicalNeeds": "Vaccinations enfants",
+      "status": "active",
+      "aiScore": 72
+    }
+  ],
+  "articles": [
+    {
+      "id": "ART001",
+      "title": "Les 5 Piliers d'une Nutrition Équilibrée pour la Famille",
+      "description": "Guide complet sur les aliments essentiels pour chaque membre de la famille",
+      "category": "health",
+      "author": "Dr. Hana Medjahed",
+      "readingTime": 8,
+      "status": "published",
+      "targetAudience": ["parents", "mothers"],
+      "language": "fr"
+    },
+    {
+      "id": "ART002",
+      "title": "Soins Prénatals: Tout ce que Vous Devez Savoir",
+      "description": "Guide détaillé sur les visites prénatales et les examens importants",
+      "category": "maternal-health",
+      "author": "Dr. Karim Belkadi",
+      "readingTime": 10,
+      "status": "published",
+      "targetAudience": ["pregnant-women"],
+      "language": "fr"
+    },
+    {
+      "id": "ART003",
+      "title": "Hygiène Personnelle et Prévention des Maladies",
+      "description": "Pratiques essentielles d'hygiène pour réduire les risques de maladies",
+      "category": "health",
+      "author": "Infirmière Majida Saidi",
+      "readingTime": 6,
+      "status": "published",
+      "targetAudience": ["all"],
+      "language": "fr"
+    },
+    {
+      "id": "ART004",
+      "title": "Gestion du Diabète au Quotidien",
+      "description": "Conseils pratiques pour vivre avec le diabète",
+      "category": "chronic-disease",
+      "author": "Dr. Nadia Bahri",
+      "readingTime": 12,
+      "status": "published",
+      "targetAudience": ["elderly", "chronic-disease-patients"],
+      "language": "fr"
+    },
+    {
+      "id": "ART005",
+      "title": "Développement des Enfants: Étapes Clés de 0 à 5 Ans",
+      "description": "Repères de développement moteur, cognitif et émotionnel",
+      "category": "child-development",
+      "author": "Pédiatre Amira Gharbi",
+      "readingTime": 9,
+      "status": "published",
+      "targetAudience": ["parents", "mothers", "caregivers"],
+      "language": "fr"
+    }
+  ],
+  "packs": [
+    {
+      "id": "PACK001",
+      "name": "Pack Santé Mère-Enfant",
+      "description": "Soins maternels et pédiatriques complets",
+      "contents": ["Visites prénatales", "Examens pédiatriques", "Vaccinations", "Conseils nutrition"],
+      "targetGroup": "pregnant-mothers-newborns",
+      "priority": 1,
+      "cost": 450,
+      "duration": 12,
+      "status": "active"
+    },
+    {
+      "id": "PACK002",
+      "name": "Pack Soutien Nutritionnel",
+      "description": "Aide alimentaire et conseils nutritionnels",
+      "contents": ["Panier alimentaire", "Conseils nutrition", "Suppléments nutritifs", "Éducation culinaire"],
+      "targetGroup": "malnourished-families",
+      "priority": 2,
+      "cost": 300,
+      "duration": 6,
+      "status": "active"
+    },
+    {
+      "id": "PACK003",
+      "name": "Pack Gestion Maladie Chronique",
+      "description": "Support pour maladies chroniques (diabète, hypertension)",
+      "contents": ["Suivi médical régulier", "Médicaments", "Monitoring", "Éducation sanitaire"],
+      "targetGroup": "chronic-disease-patients",
+      "priority": 1,
+      "cost": 600,
+      "duration": 12,
+      "status": "active"
+    },
+    {
+      "id": "PACK004",
+      "name": "Pack Aide Personnes Âgées",
+      "description": "Accompagnement et soins des personnes âgées",
+      "contents": ["Visites régulières", "Soins à domicile", "Aide administrative", "Lien social"],
+      "targetGroup": "elderly",
+      "priority": 2,
+      "cost": 400,
+      "duration": 12,
+      "status": "active"
+    },
+    {
+      "id": "PACK005",
+      "name": "Pack Éducation Enfants",
+      "description": "Support scolaire et développement enfants",
+      "contents": ["Suivi scolaire", "Aide aux devoirs", "Matériel éducatif", "Activités ludiques"],
+      "targetGroup": "school-age-children",
+      "priority": 3,
+      "cost": 250,
+      "duration": 9,
+      "status": "active"
+    },
+    {
+      "id": "PACK006",
+      "name": "Pack Urgence Sociale",
+      "description": "Aide d'urgence pour crises sociales",
+      "contents": ["Aide financière", "Logement d'urgence", "Nourriture", "Référencement services"],
+      "targetGroup": "families-in-crisis",
+      "priority": 0,
+      "cost": 800,
+      "duration": 3,
+      "status": "active"
+    }
+  ],
+  "routes": [
+    {
+      "id": "ROUTE001",
+      "name": "Tunis Centre - Lundi",
+      "description": "Route hebdomadaire pour secteur Tunis Centre",
+      "governorate": "Tunis",
+      "stops": 8,
+      "distance": 25.5,
+      "estimatedTime": 240,
+      "families": ["FAM001"],
+      "frequency": "weekly",
+      "dayOfWeek": "monday",
+      "status": "active"
+    },
+    {
+      "id": "ROUTE002",
+      "name": "Sfax Métropole - Mardi",
+      "description": "Route hebdomadaire pour secteur Sfax",
+      "governorate": "Sfax",
+      "stops": 10,
+      "distance": 35.8,
+      "estimatedTime": 300,
+      "families": ["FAM002"],
+      "frequency": "weekly",
+      "dayOfWeek": "tuesday",
+      "status": "active"
+    },
+    {
+      "id": "ROUTE003",
+      "name": "Sousse Côte - Mercredi",
+      "description": "Route côtière pour Sousse et alentours",
+      "governorate": "Sousse",
+      "stops": 7,
+      "distance": 28.3,
+      "estimatedTime": 210,
+      "families": ["FAM003"],
+      "frequency": "weekly",
+      "dayOfWeek": "wednesday",
+      "status": "active"
+    }
+  ],
+  "visits": [
+    {
+      "id": "VIS001",
+      "familyId": "FAM001",
+      "volunteerId": "VOL001",
+      "visitType": "routine-check",
+      "duration": 45,
+      "notes": "Famille en bonne santé générale. Enfants en développement normal.",
+      "outcome": "stable",
+      "packsProvided": ["PACK001"]
+    },
+    {
+      "id": "VIS002",
+      "familyId": "FAM002",
+      "volunteerId": "VOL002",
+      "visitType": "medical-check",
+      "duration": 90,
+      "notes": "Visite pour arthrite. Prescription de physiothérapie. Besoin transport.",
+      "outcome": "intervention-provided",
+      "packsProvided": ["PACK003"]
+    },
+    {
+      "id": "VIS003",
+      "familyId": "FAM003",
+      "volunteerId": "VOL001",
+      "visitType": "prenatal",
+      "duration": 60,
+      "notes": "Suivi prénatal normal. Enceinte de 7 mois. Préparation accouchement.",
+      "outcome": "stable",
+      "packsProvided": ["PACK001"]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ALERT001",
+      "familyId": "FAM001",
+      "type": "health-risk",
+      "severity": "high",
+      "title": "Suivi de Diabète en Retard",
+      "description": "La famille FAM001 n'a pas eu de suivi diabétique depuis 2 mois.",
+      "status": "open"
+    },
+    {
+      "id": "ALERT002",
+      "familyId": "FAM002",
+      "type": "social-risk",
+      "severity": "critical",
+      "title": "Accès Limité à l'Eau",
+      "description": "La famille FAM002 signale un accès très limité à l'eau potable.",
+      "status": "open"
+    },
+    {
+      "id": "ALERT003",
+      "familyId": "FAM005",
+      "type": "emergency",
+      "severity": "critical",
+      "title": "Personne Âgée Chute",
+      "description": "Personne âgée a eu une chute mineure. Vérification sécurité urgente.",
+      "status": "resolved"
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "VOL001",
+      "name": "Hana Medjahed",
+      "email": "hana.medjahed@volunteers.org",
+      "phone": "+216 91 234 5678",
+      "specialization": "healthcare",
+      "certifications": ["RCP", "Nutrition"],
+      "experience": 5,
+      "status": "active",
+      "hoursPerWeek": 20
+    },
+    {
+      "id": "VOL002",
+      "name": "Karim Belkadi",
+      "email": "karim.belkadi@volunteers.org",
+      "phone": "+216 92 345 6789",
+      "specialization": "medical-support",
+      "certifications": ["Infirmier Diplomé"],
+      "experience": 8,
+      "status": "active",
+      "hoursPerWeek": 25
+    },
+    {
+      "id": "VOL003",
+      "name": "Majida Saidi",
+      "email": "majida.saidi@volunteers.org",
+      "phone": "+216 93 456 7890",
+      "specialization": "community-outreach",
+      "certifications": ["Communication Sociale"],
+      "experience": 3,
+      "status": "active",
+      "hoursPerWeek": 15
+    }
+  ]
+}
